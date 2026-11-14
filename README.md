@@ -1,21 +1,21 @@
 # Hi, I'm Shashank 👋
 
-### Software Engineer | Java & Spring Boot | Cloud & DevOps
+### AI Engineer | Generative AI & Agentic Systems | Python
 
 [![Visit my portfolio](https://img.shields.io/badge/Visit_my_portfolio-shashankdev.tech-EFA47D?style=for-the-badge&logo=googlechrome&logoColor=101211)](https://shashankdev.tech/)
 
 **[Explore my portfolio → shashankdev.tech](https://shashankdev.tech/)**  
-Projects, engineering case studies, professional experience, technical skills, Microsoft certifications, and my AI-assisted development workflow.
+AI projects, engineering case studies, professional experience, technical skills, cloud certifications, and my approach to building reliable AI applications.
 
-I'm a software engineer with **2+ years of professional experience** working with enterprise applications and technologies including **Java 17, Spring Boot, REST APIs, microservices, and Azure**.
+I'm an **AI Engineer** with **2+ years of software development experience**, focused on **Python, Generative AI, Retrieval-Augmented Generation (RAG), and agentic workflows**.
 
-I'm currently strengthening my skills in **Cloud & DevOps**, with a focus on **AWS, Docker, CI/CD, Infrastructure as Code, Kubernetes, and Linux**.
+I build with **FastAPI, LangChain, LangGraph, LLM APIs, and vector databases**, with an emphasis on **contextual retrieval, tool calling, stateful orchestration, and LLM evaluation**.
 
-I enjoy turning applications into complete, deployable systems — from backend development to containerization, automation, cloud deployment, and monitoring.
+I enjoy turning AI prototypes into usable applications — connecting models to data and tools, adding human review, and validating behavior before deployment.
 
 ---
 
-## 🏅 Microsoft Certifications
+## 🏅 Cloud & AI Certifications
 
 ![AI-200](https://img.shields.io/badge/Microsoft_Certified-AI--200-0078D4?style=for-the-badge)
 ![AZ-900](https://img.shields.io/badge/Microsoft_Certified-AZ--900-0078D4?style=for-the-badge)
@@ -25,29 +25,32 @@ I enjoy turning applications into complete, deployable systems — from backend 
 - **Microsoft Certified: Azure Fundamentals — AZ-900**  
   Cloud concepts, Azure services, management, and governance. [Certification details](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/).
 
-*Microsoft links describe the certifications. Personal credential verification is available on request.*
+- **AWS Certified Solutions Architect – Associate — SAA-C03**  
+  AWS architecture, resilience, security, and cost optimization.
+
+*Certification links describe the credentials. Personal credential verification is available on request.*
 
 ---
 
 ## 🚀 What I'm Focused On
 
-- ☁️ Building and deploying applications on **AWS**
-- 🐳 Containerizing applications with **Docker**
-- 🔄 Creating **CI/CD pipelines** with GitHub Actions
-- 🏗️ Learning **Infrastructure as Code** with Terraform
-- ☸️ Building hands-on experience with **Kubernetes**
-- ☕ Strengthening **Java & Spring Boot** backend development
-- 🐧 Improving Linux, networking, and cloud fundamentals
+- ☁️ Building **Generative AI applications** with Python, FastAPI, AWS, and Azure
+- 🐳 Packaging **AI services and inference APIs** with Docker
+- 🔄 Designing **agentic workflows** with LangChain, LangGraph, and tool calling
+- 🏗️ Implementing **RAG pipelines**, embeddings, and vector-based retrieval
+- ☸️ Improving **LLM evaluation**, response faithfulness, and hallucination checks
+- ☕ Developing **multimodal workflows** with Gemini, OpenAI, and FFmpeg
+- 🐧 Building reliable systems with **checkpoints, retries, observability, and CI/CD**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
+### AI & Backend
+![Python](https://img.shields.io/badge/Python-ED8B00?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-6DB33F?style=flat-square&logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-005571?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-C71A36?style=flat-square&logo=langgraph&logoColor=white)
 
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-web-services&logoColor=white)
@@ -59,19 +62,19 @@ I enjoy turning applications into complete, deployable systems — from backend 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vector Databases](https://img.shields.io/badge/Vector_DBs-4479A1?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F05032?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-181717?style=flat-square&logo=redis&logoColor=white)
+![Git](https://img.shields.io/badge/Git-FF6C37?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 ## 💼 Professional Background
 
-- Experience working with **Java 17, Spring Boot, REST APIs, and microservice-based applications**
-- Exposure to applications deployed in **Microsoft Azure**
-- Experience working in enterprise development and production-support environments
-- Currently transitioning my hands-on learning toward **AWS Cloud & DevOps engineering**
+- Experience building **enterprise banking applications, REST APIs, and microservices** at TCS
+- Hands-on work with **Python, FastAPI, Django, React, and SQL**
+- Applied AI experience with **RAG, LangChain, LangGraph, vector databases, and LLM integration**
+- Focused on **AI engineering**, combining retrieval, agent orchestration, evaluation, and cloud delivery
 
 > I keep employer/client source code and internal material private. The repositories here are personal projects built to demonstrate my own engineering skills.
 
@@ -80,18 +83,18 @@ I enjoy turning applications into complete, deployable systems — from backend 
 ## ⭐ Featured Projects
 
 ### [IncidentIQ — Cloud Incident Management & AI RCA](https://github.com/shashank4066/IncidentIQ)
-A Java 21, Spring Boot, and React reference platform for alert ingestion, incident lifecycles, and evidence-based AI investigation.
+An AI-assisted incident investigation platform with an **OpenAI-compatible LLM adapter**, evidence validation, and a Java 21/Spring Boot and React application.
 
-- **Engineering depth:** persistent event-ID idempotency, guarded state transitions, transactional outbox, Kafka worker, bounded retries, and evidence validation.
-- **Delivery & observability:** PostgreSQL, Redis, OpenTelemetry, Prometheus, Grafana, Docker, Kubernetes, and Azure/AKS infrastructure configuration.
-- **Quality:** documented Java/frontend checks, Compose integration smoke tests, and Playwright scenarios. AI analysis remains advisory.
+- **Applied AI:** bounded evidence snapshots, validated model output, log references, heuristic fallback, and human verification of root-cause hypotheses.
+- **Reliable execution:** event-ID idempotency, transactional outbox, Kafka retries, stale-result rejection, PostgreSQL, Redis, and OpenTelemetry.
+- **Quality:** Java/frontend checks, Compose integration smoke tests, and Playwright scenarios. AI analysis stays advisory; remediation remains under human control.
 
 ### [FrameForge — Supervised AI Video Workflow](https://github.com/shashank4066/frameforge-agentic-video)
-A Python/FastAPI workflow taking a creative brief through scripting, storyboards, narration, subtitles, and FFmpeg MP4 composition.
+A **Python/FastAPI agentic workflow** taking a creative brief through scripting, storyboards, narration, subtitles, and FFmpeg MP4 composition.
 
 - **Engineering depth:** persisted checkpoints, job leases, retries, restart recovery, artifact provenance, and human approval gates.
-- **Applied AI:** optional Gemini/OpenAI integrations, with distinct free, demo, and live provider modes.
-- **Quality:** automated Python tests and CI with mocked provider requests.
+- **Applied AI:** optional Gemini content planning and speech; OpenAI function calling, image generation, and narration in live mode. Free, demo, and live modes remain distinct.
+- **Quality:** automated Python tests, provider-contract checks, and CI with mocked provider requests.
 
 ### [VidHaul — Full-Stack Media Processing](https://github.com/shashank4066/vidhaul)
 A Node.js/Express media application with a JavaScript interface, integrating yt-dlp and FFmpeg.
@@ -106,9 +109,9 @@ A Node.js/Express media application with a JavaScript interface, integrating yt-
 ## 📚 Currently Learning
 
 ```text
-AWS Cloud Architecture  •  Docker  •  Terraform
-Kubernetes              •  CI/CD  •  Linux
-System Design           •  Spring Boot
+Advanced RAG            •  LLM Evaluation  •  Fine-tuning
+LangGraph               •  Agent Memory    •  Tool Calling
+Multimodal AI           •  MLOps           •  AWS & Azure
 ```
 
 ---
@@ -120,5 +123,5 @@ System Design           •  Spring Boot
 ---
 
 <p align="center">
-  <b>Build. Automate. Deploy. Improve.</b>
+  <b>Build. Ground. Evaluate. Improve.</b>
 </p>
