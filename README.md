@@ -26,7 +26,8 @@ A Spring Boot and React incident dashboard. I limited the model to a snapshot of
 
 ## Credentials
 
-- [Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)](https://learn.microsoft.com/api/credentials/share/en-us/Shashank-5667/9781E356DCF556E?sharingId=D060A035280A2E70)
+- [Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)](https://learn.microsoft.com/api/credentials/share/en-us/Shashank-5667/9781E356DCF556E?sharingId=D060A035280A2E70)  
+  Issued Dec 27, 2026 · Expires Dec 27, 2027 · Credential ID 9781E356DCF556E
 - [AWS Solutions Architect – Associate](https://www.credly.com/badges/77b0e455-9736-4a90-939b-94fcc2e6f495/public_url)
 - [Azure AI Cloud Developer Associate](https://learn.microsoft.com/api/credentials/share/en-us/Shashank-5667/62007046B66E3FD4?sharingId=D060A035280A2E70)
 - [Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/Shashank-5667/41FA771330F536A0?sharingId=D060A035280A2E70)
